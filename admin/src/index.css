@@ -1,0 +1,22 @@
+.app-contents{
+    display: flex;
+}
+.right-section{
+    animation: appearance 0.7s ease-in;
+}
+.flex-col{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.cursor{
+    cursor: pointer;
+}
+@keyframes appearance {
+    0%{
+        opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+}
