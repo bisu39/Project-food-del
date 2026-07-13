@@ -50,12 +50,14 @@ project-food-del/
 - Vite
 - React Router
 - Axios
+- React Toastify
 
 ### Admin
 - React
 - Vite
 - React Router
 - React Toastify
+- Axios
 
 ### Backend
 - Node.js
